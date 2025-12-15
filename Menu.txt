@@ -1,0 +1,9 @@
+Эспрессо 250мл,100,Кофе,/Image/Espresso.jpg
+Стейк из говядины 220г,2500,Горячее,/Image/Steak.jpg
+Овощи на гриле 250г,450,Гарниры,/Image/VegetablesGrilled.jpg
+Латте 250мл,110,Кофе,/Image/Latte.jpg
+Картофель фри 150г,180,Гарниры,/Image/FrenchFries.jpg
+Картофель пюре 150г,180,Гарниры,/Image/MashedPotatoes.jpg
+Капучино 250мл,110,Кофе,/Image/Cappuccino.jpg
+Жаркое 340г,570,Горячее,/Image/Roast.jpg
+Баранья корейка 200г,680,Горячее,/Image/LoinLamb.jpg
